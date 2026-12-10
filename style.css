@@ -573,3 +573,67 @@ img {
     }
 
 }
+
+/* ADD CITY FORM */
+
+.add-city {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.add-city h3 {
+    color: #2146a5;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.add-city__form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.add-city__form label {
+    font-weight: 500;
+    color: #26354a;
+}
+
+.add-city__form input,
+.add-city__form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #d1dbe8;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.add-city__form input:focus,
+.add-city__form select:focus {
+    outline: none;
+    border-color: #2864e8;
+    box-shadow: 0 0 5px rgba(40, 100, 232, 0.2);
+}
+
+#form-message {
+    min-height: 20px;
+    font-weight: 500;
+}
+
+.add-city__form button {
+    width: 100%;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .add-city {
+        padding: 20px;
+        margin: 30px auto;
+    }
+}

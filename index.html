@@ -121,6 +121,68 @@
     </select>
 
 </div>
+
+<!-- ADD NEW CITY FORM -->
+<div class="add-city">
+    <h3>Add a New City</h3>
+
+    <form id="city-form" class="add-city__form">
+
+        <label for="city-name">City Name</label>
+        <input
+            type="text"
+            id="city-name"
+            placeholder="Enter city name"
+            required
+        >
+
+        <label for="city-temperature">Temperature (°C)</label>
+        <input
+            type="number"
+            id="city-temperature"
+            placeholder="Enter temperature"
+            min="-50"
+            max="60"
+            required
+        >
+
+        <label for="city-category">Weather Category</label>
+        <select id="city-category" required>
+            <option value="">Select weather</option>
+            <option value="Sunny">Sunny</option>
+            <option value="Cloudy">Cloudy</option>
+            <option value="Rainy">Rainy</option>
+        </select>
+
+        <label for="city-humidity">Humidity (%)</label>
+        <input
+            type="number"
+            id="city-humidity"
+            placeholder="0–100"
+            min="0"
+            max="100"
+            required
+        >
+
+        <label for="city-wind">Wind Speed (km/h)</label>
+        <input
+            type="number"
+            id="city-wind"
+            placeholder="Enter wind speed"
+            min="0"
+            max="300"
+            required
+        >
+
+        <p id="form-message" aria-live="polite"></p>
+
+        <button type="submit" class="button button--primary">
+            Add City
+        </button>
+
+    </form>
+</div>
+
                 <div class="cities__grid"></div>
 
                 <p class="cities__note">
