@@ -1,0 +1,25 @@
+{
+  "name": "weatherapp_baltabaeva",
+  "version": "1.0.0",
+  "description": "Weather forecast web application",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MARIYAMBALTABAEVA5/WeatherApp_Baltabaeva.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MARIYAMBALTABAEVA5/WeatherApp_Baltabaeva/issues"
+  },
+  "homepage": "https://github.com/MARIYAMBALTABAEVA5/WeatherApp_Baltabaeva#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
